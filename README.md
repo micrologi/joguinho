@@ -1,4 +1,6 @@
-# joguinho
+# River Raid
 Joguinho em HTML + CSS + Javascript da turma de DEV (Senai)
 
-teste
+## Autor 
+Marlon Andrei
+
