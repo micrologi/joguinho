@@ -1,11 +1,98 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071522">
+    <title>River Strike - Arcade</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<div class="game-shell">
+
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-icon">✦</span>
+            <div>
+                <h1>RIVER STRIKE</h1>
+                <small>ARCADE COMBAT SYSTEM</small>
+            </div>
+        </div>
+        <div class="status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <main class="game-container">
+
+        <canvas id="gameCanvas" width="480" height="720"></canvas>
+
+        <div class="hud">
+            <div class="hud-item">
+                <small>SCORE</small>
+                <strong id="score">000000</strong>
+            </div>
+            <div class="hud-item">
+                <small>LEVEL</small>
+                <strong id="level">01</strong>
+            </div>
+            <div class="hud-item">
+                <small>LIVES</small>
+                <strong id="lives">♥ ♥ ♥</strong>
+            </div>
+        </div>
+
+        <div class="fuel-panel">
+            <div class="fuel-label">
+                <span>FUEL SYSTEM</span>
+                <strong id="fuelText">100%</strong>
+            </div>
+            <div class="fuel-track">
+                <div id="fuelBar"></div>
+            </div>
+        </div>
+
+        <div id="overlay" class="overlay">
+            <div class="modal">
+                <div class="modal-symbol">✦</div>
+                <p class="eyebrow">ARCADE FLIGHT EXPERIENCE</p>
+                <h2 id="overlayTitle">RIVER<br><span>STRIKE</span></h2>
+                <p id="overlayDescription">
+                    Prepare seu caça. Sua missão começa agora.
+                </p>
+                <button id="startButton">INICIAR MISSÃO <span>➜</span></button>
+                <div class="instructions">
+                    <span>↑ ↓ ← → MOVIMENTAR</span>
+                    <span>ESPAÇO ATIRAR</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-controls">
+            <div class="direction-pad">
+                <button data-key="ArrowUp">▲</button>
+                <div>
+                    <button data-key="ArrowLeft">◀</button>
+                    <button data-key="ArrowDown">▼</button>
+                    <button data-key="ArrowRight">▶</button>
+                </div>
+            </div>
+            <button id="mobileFire" class="fire-button">FIRE</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <span>RIVER STRIKE © 2026</span>
+        <span>MISSION CONTROL // ARCADE MODE</span>
+    </footer>
+
+</div>
+
+<script src="game.js"></script>
 </body>
 </html>
